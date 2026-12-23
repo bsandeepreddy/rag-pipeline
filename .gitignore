@@ -1,0 +1,9 @@
+.venv/
+.venv-fast/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/
+*.pkl
+results.json
